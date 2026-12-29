@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+
+# Datos de clientes: nunca al repositorio
+*.csv
+*.xlsx
+*.xls
+!tabla_ciiu_sfc.csv
+!ejemplo_solicitudes.xlsx
